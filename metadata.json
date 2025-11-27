@@ -1,0 +1,5 @@
+{
+  "name": "Project AI Planner",
+  "description": "A model-driven template generator to create comprehensive project plans and setup files using predefined best-practice components.",
+  "requestFramePermissions": []
+}
